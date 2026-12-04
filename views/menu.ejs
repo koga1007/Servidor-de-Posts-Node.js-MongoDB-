@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo lembrete</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main>
+        <h1>Cadastre um novo lembrete</h1>
+
+        <img class="sino" src="/sino.svg" alt="Sino com relógio">
+
+        <h2>O que você gostaria de lembrar?</h2>
+
+        <form action="/criado" method="post">
+            <fieldset class="categorias">
+                <legend>Categoria</legend>
+
+                <input type="radio" id="cat-tarefas" name="categoria" value="Tarefas">
+                <label for="cat-tarefas">Tarefas</label>
+
+                <input type="radio" id="cat-reunioes" name="categoria" value="Reuniões">
+                <label for="cat-reunioes">Reuniões</label>
+
+                <input type="radio" id="cat-compromissos" name="categoria" value="Compromissos">
+                <label for="cat-compromissos">Compromissos</label>
+            </fieldset>
+
+            <p class="campo">
+                <label for="titulo">Título:</label>
+                <input type="text" id="titulo" name="titulo" required>
+            </p>
+
+            <p class="campo">
+                <label for="descricao">Descrição:</label>
+                <input type="text" id="descricao" name="descricao">
+            </p>
+
+            <p class="campo">
+                <label for="local">Local:</label>
+                <input type="text" id="local" name="local">
+            </p>
+
+            <p class="campo">
+                <label for="data">Data:</label>
+                <input type="date" id="data" name="data">
+            </p>
+
+            <p class="campo">
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora">
+            </p>
+
+            <p class="acoes"><button type="submit">Salvar</button></p>
+            <p class="acoes"><a class="botao" href="/lista">Listar</a></p>
+        </form>
+    </main>
+</body>
+</html>

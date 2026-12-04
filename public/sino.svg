@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" fill="none" stroke="#234009" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Sino com relógio">
+    <!-- argola -->
+    <path d="M88 30 C88 12 112 12 112 30"/>
+    <!-- corpo do sino -->
+    <path d="M62 126 V92 C62 62 80 40 100 40 C120 40 138 62 138 92 V126 L160 144 V154 H40 V144 Z"/>
+    <!-- detalhe na base -->
+    <path d="M70 140 H92"/>
+    <!-- badalo -->
+    <path d="M80 158 A20 20 0 0 0 120 158"/>
+    <!-- relógio -->
+    <circle cx="150" cy="64" r="24" fill="#9acd32"/>
+    <path d="M150 50 V65 L160 72"/>
+</svg>

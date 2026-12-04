@@ -1,0 +1,170 @@
+:root {
+    --fundo: #9acd32;
+    --texto: #234009;
+    --campo: #f6e8e8;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 2.5rem 1rem 3rem;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: Georgia, "DejaVu Serif", "Times New Roman", serif;
+    line-height: 1.4;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 1.5rem;
+    font-size: 1.9rem;
+}
+
+h2 {
+    margin: 1.5rem 0 1.25rem;
+    font-size: 1.7rem;
+}
+
+.sino {
+    width: 150px;
+    max-width: 60%;
+    height: auto;
+}
+
+form {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+/* Categorias: aparecem como texto simples; a escolhida fica em negrito e sublinhada */
+.categorias {
+    margin: 0 0 1.25rem;
+    padding: 0;
+    border: 0;
+}
+
+.categorias legend {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.categorias input {
+    position: absolute;
+    opacity: 0;
+}
+
+.categorias label {
+    display: block;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.categorias input:checked + label {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.categorias input:focus-visible + label {
+    outline: 2px solid var(--texto);
+    outline-offset: 2px;
+}
+
+/* Campos */
+.campo {
+    margin: 0 0 1rem;
+}
+
+.campo label {
+    margin-right: 0.25rem;
+}
+
+.campo input {
+    width: 14rem;
+    max-width: 100%;
+    padding: 0.3rem 0.4rem;
+    border: 1px solid #8d8d8d;
+    background: var(--campo);
+    color: #1b1b1b;
+    font: inherit;
+    font-size: 0.9rem;
+}
+
+.campo input[type="date"],
+.campo input[type="time"] {
+    width: auto;
+}
+
+.campo input:focus-visible {
+    outline: 3px solid var(--texto);
+    outline-offset: 1px;
+}
+
+/* Botões */
+.acoes {
+    margin: 0 0 0.9rem;
+}
+
+button,
+.botao {
+    display: inline-block;
+    padding: 0.25rem 0.7rem;
+    border: 1px solid #7a7a7a;
+    border-radius: 4px;
+    background: #efefef;
+    color: #111;
+    font: inherit;
+    font-size: 0.85rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.botao:hover {
+    background: #e2e2e2;
+}
+
+button:focus-visible,
+.botao:focus-visible {
+    outline: 3px solid var(--texto);
+    outline-offset: 2px;
+}
+
+/* Lista de lembretes */
+.lista {
+    display: grid;
+    gap: 1rem;
+    max-width: 560px;
+    margin: 1.5rem auto;
+    padding: 0;
+    list-style: none;
+}
+
+.lembrete {
+    padding: 0.9rem 1rem;
+    border: 2px solid var(--texto);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.35);
+    text-align: left;
+}
+
+.lembrete h3 {
+    margin: 0.1rem 0 0.3rem;
+    font-size: 1.15rem;
+}
+
+.lembrete p {
+    margin: 0.2rem 0;
+}
+
+.categoria {
+    font-size: 0.85rem;
+    font-weight: bold;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lembretes</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main>
+        <h1>Seus lembretes</h1>
+
+        <% if (lembretes.length === 0) { %>
+            <p>Nenhum lembrete cadastrado ainda.</p>
+        <% } else { %>
+            <ul class="lista">
+                <% lembretes.forEach(l => { %>
+                    <li class="lembrete">
+                        <% if (l.categoria) { %>
+                            <span class="categoria"><%= l.categoria %></span>
+                        <% } %>
+                        <h3><%= l.titulo %></h3>
+                        <% if (l.descricao) { %><p><%= l.descricao %></p><% } %>
+                        <% if (l.local) { %><p>Local: <%= l.local %></p><% } %>
+                        <% if (l.data || l.hora) { %>
+                            <p><%= formatarData(l.data) %> <%= l.hora %></p>
+                        <% } %>
+                    </li>
+                <% }) %>
+            </ul>
+        <% } %>
+
+        <p class="acoes"><a class="botao" href="/">Novo lembrete</a></p>
+    </main>
+</body>
+</html>
